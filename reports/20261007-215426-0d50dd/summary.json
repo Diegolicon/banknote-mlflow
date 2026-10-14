@@ -1,0 +1,52 @@
+{
+  "batch_id": "20261007-215426-0d50dd",
+  "dataset": {
+    "source": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+    "sha256": "d0539aaed2139ba7a587b3e34fb345ce503ff7d5d33dbf9912d8e195ce425cb9",
+    "original_rows": 1372,
+    "duplicates_removed": 24
+  },
+  "split_sizes": {
+    "train": 808,
+    "validation": 270,
+    "test": 270
+  },
+  "selection_rule": "Maior F1 de validação; desempate: menor log_loss e nome",
+  "experiments": [
+    {
+      "experiment": "Banknote-01-Sem-Padronizacao",
+      "run_id": "25b01cbaef46444fb2226fdc53e3a439",
+      "model_uri": "models:/m-4937b69fe1ba4e39a77a150761cc51dd",
+      "best_epoch": 200,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "roc_auc": 1.0,
+      "log_loss": 0.00040761176760688447
+    },
+    {
+      "experiment": "Banknote-02-Com-Padronizacao",
+      "run_id": "50a2e04f4501492cb73d165dac7e6e4f",
+      "model_uri": "models:/m-8de3dae118784b42badc377dfd283e03",
+      "best_epoch": 200,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "roc_auc": 1.0,
+      "log_loss": 0.0006908440581284737
+    }
+  ],
+  "selected_experiment": "Banknote-01-Sem-Padronizacao",
+  "selected_model_uri": "models:/m-4937b69fe1ba4e39a77a150761cc51dd",
+  "test_run_id": "5ab6a90578fa427eaa10236b3246deaf",
+  "test": {
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "roc_auc": 1.0,
+    "log_loss": 0.001295122339678538
+  }
+}

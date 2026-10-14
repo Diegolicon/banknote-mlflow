@@ -1,0 +1,1 @@
+OK: duas runs de treino e teste FINISHED; histórico completo; modelo recarregado reproduz as probabilidades.
